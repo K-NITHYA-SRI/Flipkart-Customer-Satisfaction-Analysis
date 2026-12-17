@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Private datasets
+data/*.csv
+data/*.xlsx
+data/*.xls
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Trained machine learning models
+models/*.pkl
+
+# Output CSV files (may contain customer-level data)
+outputs/*.csv
+outputs/**/*.csv
+
+# Old notebook-generated files
+notebooks/models/
+notebooks/outputs/

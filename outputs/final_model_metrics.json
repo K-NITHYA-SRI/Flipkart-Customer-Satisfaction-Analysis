@@ -1,0 +1,25 @@
+{
+    "selected_model": "Random Forest Tuned",
+    "best_parameters": {
+        "n_estimators": 150,
+        "min_samples_split": 10,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": null
+    },
+    "accuracy": 0.4704741212074183,
+    "balanced_accuracy": 0.2466172987417365,
+    "macro_precision": 0.23642862240183193,
+    "macro_recall": 0.2466172987417365,
+    "macro_f1": 0.23205132886295016,
+    "weighted_precision": 0.571285032196688,
+    "weighted_recall": 0.4704741212074183,
+    "weighted_f1": 0.5104810025265506,
+    "low_csat_precision": 0.24167403477748306,
+    "low_csat_recall": 0.4368673415023974,
+    "low_csat_f1": 0.3111954459203036,
+    "multiclass_roc_auc": 0.5828729252382852,
+    "training_records": 73020,
+    "testing_records": 12887,
+    "feature_count": 17
+}
