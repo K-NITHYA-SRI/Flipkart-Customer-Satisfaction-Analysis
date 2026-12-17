@@ -122,72 +122,58 @@ Flipkart_CSAT_Project/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Flipkart_CSAT_Project
+git clone https://github.com/K-NITHYA-SRI/Flipkart-Customer-Satisfaction-Analysis.git
+cd Flipkart-Customer-Satisfaction-Analysis
 ```
 
-### 2. Create a virtual environment
+### 2. Create and activate a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-### 3. Activate the environment
+Windows:
 
-Windows PowerShell:
-
-```powershell
-.\venv\Scripts\Activate.ps1
+```bash
+venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Add the dataset
+### 4. Add the dataset
 
-Place your authorized dataset inside the `data` folder:
+Place the authorized dataset at:
 
-`data/Customer_support_data.csv`
+```text
+data/Customer_support_data.csv
+```
 
-### 6. Run the dashboard
+See `data/README.md` for dataset instructions.
+
+### 5. Train the machine learning models
+
+Run the following scripts from the project root:
+
+```bash
+python flipkart_csat_binary.py
+python flipkart_csat_final.py
+```
+
+These scripts generate the trained model files inside the `models/` directory:
+
+- `flipkart_csat_binary_model.pkl`
+- `flipkart_csat_improved_model.pkl`
+
+The trained model files are excluded from GitHub because of their large size. They must be generated locally before using the dashboard.
+
+### 6. Launch the Streamlit dashboard
 
 ```bash
 python -m streamlit run app.py
 ```
 
 Open the local URL displayed in your terminal.
-
-## Dashboard Modules
-
-1. Dashboard Overview
-2. Customer Analytics
-3. Model Performance
-4. Customer Prediction
-5. Reports & Downloads
-
-## Screenshots
-
-Screenshots of the interactive dashboard will be added here.
-
-## Future Improvements
-
-- Improve prediction performance for minority CSAT classes.
-- Experiment with advanced ensemble algorithms.
-- Add explainable AI using SHAP.
-- Introduce real-time customer feedback analysis.
-- Improve model precision and calibration.
-- Deploy the dashboard to a cloud platform.
-
-## Disclaimer
-
-This is an academic machine learning project. Model predictions are experimental and should not be treated as definitive assessments of individual customers.
-
-Dataset provenance and permissions should be verified before redistribution or production use.
-
-## Author
-
-B.Tech Computer Engineering Major Project
-
